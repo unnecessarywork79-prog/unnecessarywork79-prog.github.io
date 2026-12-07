@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apri ricetta — METABOLIC: Kcal Master</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: #f4f6f8;
+      color: #0f172a;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      text-align: center;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.4rem; }
+    p { margin: 0 0 18px; color: #475569; line-height: 1.55; }
+    .btn {
+      display: inline-block;
+      background: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 10px;
+    }
+    .note {
+      margin-top: 16px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>METABOLIC: Kcal Master</h1>
+    <p id="status">Sto preparando l'apertura della ricetta nell'app...</p>
+    <a id="open-btn" class="btn" href="metabolic://recipe">Apri in METABOLIC</a>
+    <p class="note">
+      Se l'app non si apre automaticamente, assicurati che <strong>METABOLIC: Kcal Master</strong> sia installato sul dispositivo.
+    </p>
+  </div>
+  <script>
+    (function () {
+      var search = window.location.search || "";
+      var customSchemeUrl = "metabolic://recipe" + search;
+      var btn = document.getElementById("open-btn");
+      var status = document.getElementById("status");
+
+      btn.setAttribute("href", customSchemeUrl);
+      status.textContent = "Se l'app è installata, la ricetta verrà aperta in METABOLIC.";
+
+      if (search) {
+        window.location.replace(customSchemeUrl);
+      }
+    })();
+  </script>
+</body>
+</html>
