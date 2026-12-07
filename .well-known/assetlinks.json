@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.unnecessarywork.metabolic",
+      "sha256_cert_fingerprints": [
+        "13:4E:84:99:9E:C6:63:49:02:88:4F:8E:2A:79:2F:A0:5B:81:76:07:7C:5F:73:CF:A6:41:07:BA:6B:F4:82:DB"
+      ]
+    }
+  }
+]
