@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Informativa sulla Privacy / Privacy Policy — METABOLIC: Kcal Master (Unnecessary Work)" />
+  <title>Privacy Policy — METABOLIC: Kcal Master</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #16a34a;
+      --accent-soft: #dcfce7;
+      --accent-text: #14532d;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #e7f6ec 0%, var(--bg) 260px);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .meta code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.85em;
+      color: var(--text);
+    }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .lang-bar span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .policy-card.hidden {
+      display: none;
+    }
+
+    .section-lang-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0 0 6px;
+      font-size: 1.4rem;
+      letter-spacing: -0.01em;
+    }
+
+    .updated {
+      margin: 0 0 20px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.06rem;
+      color: var(--text);
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong, p strong {
+      color: var(--text);
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--accent-text);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 14px 12px 40px;
+      }
+
+      header.hero,
+      .policy-card {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">Privacy Policy &bull; GDPR</div>
+      <h1>METABOLIC: Kcal Master</h1>
+      <p class="meta">
+        Sviluppatore / Developer: <strong>Unnecessary Work</strong> &middot;
+        Package: <code>com.unnecessarywork.metabolic</code> &middot;
+        Ultimo aggiornamento / Last updated: <strong>Dicembre 2026 / December 2026</strong>
+      </p>
+      <div class="lang-bar" role="group" aria-label="Language selector">
+        <span>Lingua / Language:</span>
+        <button type="button" class="lang-btn active" data-lang="both">Entrambe / Both</button>
+        <button type="button" class="lang-btn" data-lang="it">Italiano</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </header>
+
+    <!-- SEZIONE ITALIANO -->
+    <section id="privacy-it" class="policy-card" lang="it">
+      <span class="section-lang-tag">Italiano</span>
+      <h2>Informativa sulla Privacy</h2>
+      <p class="updated">Ultimo aggiornamento: Dicembre 2026</p>
+
+      <p>
+        La presente Informativa sulla Privacy descrive come l'applicazione mobile
+        <strong>METABOLIC: Kcal Master</strong> (package <code>com.unnecessarywork.metabolic</code>),
+        sviluppata da <strong>Unnecessary Work</strong>, gestisce i dati degli utenti nel rispetto del
+        Regolamento Generale sulla Protezione dei Dati (GDPR — Regolamento UE 2016/679) e dei requisiti
+        di Google Play Console.
+      </p>
+
+      <div class="callout">
+        <strong>Principio fondamentale (Archiviazione locale):</strong> METABOLIC non richiede registrazione
+        o account e <strong>non invia i tuoi dati personali, alimentari o corporei a server proprietari di
+        Unnecessary Work</strong>. Tutti i tuoi dati restano memorizzati esclusivamente sul tuo dispositivo.
+      </div>
+
+      <h3>1. Titolare del Trattamento e Contatti</h3>
+      <p>
+        <strong>Unnecessary Work</strong><br />
+        Email di contatto: <a href="mailto:unnecessarywork79@gmail.com">unnecessarywork79@gmail.com</a>
+      </p>
+
+      <h3>2. Dati salvati esclusivamente in locale sul dispositivo</h3>
+      <p>
+        L'app utilizza un database locale <strong>SQLite</strong> (<code>nutrition_app.db</code>) e le preferenze
+        locali di sistema (<strong>SharedPreferences</strong>) per salvare sul tuo dispositivo:
+      </p>
+      <ul>
+        <li>
+          <strong>Profilo e obiettivi nutrizionali:</strong> nickname opzionale, altezza, anno di nascita,
+          genere, ore e tipologia di lavoro/attività fisica, obiettivi (cut/mantenimento/bulk), fabbisogno
+          calorico e ripartizione di macronutrienti e pasti.
+        </li>
+        <li>
+          <strong>Diario alimentare e ricette:</strong> alimenti registrati giornalmente, quantità, calorie,
+          macro e micronutrienti, alimenti cercati o scansionati salvati nella cache locale, nonché le tue
+          ricette personalizzate e i relativi ingredienti.
+        </li>
+        <li>
+          <strong>Monitoraggio peso e idratazione:</strong> storico delle pesate giornaliere, registro
+          dell'assunzione di acqua e impostazioni dei promemoria locali (orari e frequenza).
+        </li>
+        <li>
+          <strong>Preferenze dell'app:</strong> tema chiaro/scuro/sistema, unità di misura (metriche o
+          imperiali), visibilità dei grafici, alimenti usati di recente e stato locale dell'eventuale
+          sblocco della versione Pro.
+        </li>
+        <li>
+          <strong>File CSV ed esportazioni:</strong> i file CSV generati dall'utente (esportazione dettagliata,
+          riepilogo o test) o importati dal dispositivo tramite il selettore file di sistema vengono elaborati
+          localmente; in caso di condivisione, un file temporaneo viene creato nella cache locale del
+          dispositivo esclusivamente per passarlo al menu di condivisione di Android.
+        </li>
+        <li>
+          <strong>Condivisione ricette tramite link:</strong> quando condividi una ricetta, i dati della
+          ricetta vengono codificati direttamente all'interno del link generato sul tuo dispositivo
+          (<code>https://unnecessarywork79-prog.github.io/recipe?...</code> / <code>metabolic://recipe?...</code>), senza
+          transitare su server di Unnecessary Work.
+        </li>
+      </ul>
+      <p>
+        <strong>Nota sulle stime nutrizionali:</strong> le stime di analisi (es. stime orientative su
+        parametri ematochimici o micronutrienti) vengono calcolate interamente in locale sul dispositivo e
+        hanno scopo puramente informativo, non medico.
+      </p>
+
+      <h3>3. Permessi del dispositivo</h3>
+      <ul>
+        <li>
+          <strong>Fotocamera (<code>CAMERA</code>):</strong> utilizzata esclusivamente quando avvii lo
+          scanner per leggere i codici a barre dei prodotti confezionati. Nessuna immagine o flusso video
+          viene salvato o trasmesso a server di Unnecessary Work.
+        </li>
+        <li>
+          <strong>Notifiche e sveglie/avvio (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>,
+          <code>VIBRATE</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> usati solo per programmare
+          localmente sul dispositivo i promemoria per bere acqua (nessuna notifica push remota).
+        </li>
+        <li>
+          <strong>Internet (<code>INTERNET</code>):</strong> necessario per la ricerca di alimenti nei
+          database nutrizionali pubblici, per il download dei modelli linguistici di traduzione on-device,
+          per la gestione degli acquisti Google Play e per il caricamento dei banner pubblicitari nella
+          versione gratuita.
+        </li>
+      </ul>
+
+      <h3>4. SDK e Servizi di Terze Parti</h3>
+      <p>L'app integra esclusivamente i seguenti servizi e librerie di terze parti:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob (Google Mobile Ads SDK):</strong> utilizzato solo nella versione gratuita
+          dell'app per mostrare banner pubblicitari su Android (disabilitato automaticamente se viene
+          acquistata la versione Pro). Google AdMob può raccogliere e trattare dati tecnici del dispositivo,
+          l'ID pubblicitario Android (Advertising ID), l'indirizzo IP, dati di interazione con gli annunci e
+          informazioni diagnostiche per l'erogazione, la misurazione e l'eventuale personalizzazione degli
+          annunci secondo le preferenze di consenso dell'utente.
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy di Google</a>.
+        </li>
+        <li>
+          <strong>Google Play Billing / Google Play Services (<code>in_app_purchase</code>):</strong>
+          gestisce l'acquisto una tantum della versione Pro (<code>metabolic_pro_lifetime</code>) e il
+          ripristino degli acquisti direttamente tramite Google Play Store. I dati di pagamento e fatturazione
+          sono gestiti esclusivamente da Google; l'app riceve solo l'esito della transazione.
+        </li>
+        <li>
+          <strong>Open Food Facts (<code>world.openfoodfacts.org</code> / <code>it.openfoodfacts.org</code>):</strong>
+          quando cerchi un prodotto confezionato o scansioni un codice a barre non presente nella cache locale,
+          l'app invia solo il termine di ricerca o il codice a barre alle API pubbliche di Open Food Facts
+          per scaricare i valori nutrizionali.
+          <a href="https://world.openfoodfacts.org/terms-of-use" target="_blank" rel="noopener noreferrer">Termini di Open Food Facts</a>.
+        </li>
+        <li>
+          <strong>USDA FoodData Central (<code>api.nal.usda.gov</code>):</strong>
+          durante la ricerca testuale di alimenti generici, la parola cercata viene inviata alle API pubbliche
+          dell'USDA per ottenere i valori nutrizionali.
+        </li>
+        <li>
+          <strong>Google ML Kit On-Device Translation:</strong>
+          per tradurre in locale i nomi degli alimenti USDA tra italiano e inglese, l'app può scaricare i
+          pacchetti linguistici ufficiali Google ML Kit; la traduzione avviene poi interamente offline sul
+          dispositivo.
+        </li>
+      </ul>
+
+      <h3>5. Base giuridica del trattamento (GDPR)</h3>
+      <ul>
+        <li><strong>Esecuzione del servizio richiesto dall'utente (art. 6.1.b GDPR):</strong> funzionamento delle funzioni locali dell'app, salvataggio diario, ricette, ricerche nutrizionali e acquisti in-app.</li>
+        <li><strong>Consenso dell'utente (art. 6.1.a GDPR):</strong> concessione facoltativa di permessi (fotocamera, notifiche) ed eventuale consenso alla personalizzazione degli annunci tramite Google AdMob nei Paesi SEE/Regno Unito.</li>
+        <li><strong>Legittimo interesse (art. 6.1.f GDPR):</strong> erogazione di annunci non personalizzati o limitati per sostenere lo sviluppo dell'app nella versione gratuita, prevenzione frodi e sicurezza tecnica.</li>
+      </ul>
+
+      <h3>6. Conservazione, gestione ed eliminazione dei dati</h3>
+      <p>
+        I dati inseriti nell'app restano sul tuo dispositivo finché decidi di mantenerli. Puoi modificare o
+        eliminare singoli pasti, pesate o ricette direttamente dall'app in qualsiasi momento, oppure
+        <strong>eliminare definitivamente tutti i dati locali</strong> in uno di questi modi:
+      </p>
+      <ul>
+        <li>Dalle impostazioni del telefono: <strong>Impostazioni &rarr; App &rarr; METABOLIC &rarr; Spazio di archiviazione &rarr; Cancella dati</strong>.</li>
+        <li>Disinstallando l'applicazione dal dispositivo.</li>
+      </ul>
+      <p>
+        Puoi inoltre revocare in qualunque momento i permessi di fotocamera e notifiche dalle Impostazioni di
+        Android, e revocare o limitare la personalizzazione degli annunci dalle impostazioni Google del
+        dispositivo (<strong>Impostazioni &rarr; Google &rarr; Annunci</strong>, reimpostando o eliminando
+        l'ID pubblicitario), oppure passando a METABOLIC Pro per disattivare completamente gli annunci.
+      </p>
+
+      <h3>7. Diritti dell'utente (GDPR) e Minori</h3>
+      <p>
+        Ai sensi degli artt. 15–22 del GDPR hai diritto di accesso, rettifica, cancellazione, limitazione,
+        portabilità dei dati (disponibile anche tramite esportazione CSV in-app) e opposizione, nonché il
+        diritto di proporre reclamo all'Autorità di controllo competente (in Italia, il
+        <em>Garante per la protezione dei dati personali</em>). Poiché Unnecessary Work non conserva dati
+        su server esterni, l'esercizio diretto su archivi locali è sempre sotto il tuo pieno controllo sul
+        dispositivo.
+      </p>
+      <p>
+        L'app non è destinata a minori di 14 anni (o età minima applicabile nel Paese di residenza) e non
+        raccoglie consapevolmente dati personali di minori su server propri.
+      </p>
+
+      <h3>8. Modifiche alla presente informativa</h3>
+      <p>
+        Eventuali aggiornamenti futuri a questa Informativa sulla Privacy saranno pubblicati su questa pagina
+        con l'indicazione della nuova data di aggiornamento. Per qualsiasi domanda o richiesta scrivi a:
+        <a href="mailto:unnecessarywork79@gmail.com">unnecessarywork79@gmail.com</a>.
+      </p>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section id="privacy-en" class="policy-card" lang="en">
+      <span class="section-lang-tag">English</span>
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: December 2026</p>
+
+      <p>
+        This Privacy Policy explains how the mobile application <strong>METABOLIC: Kcal Master</strong>
+        (package <code>com.unnecessarywork.metabolic</code>), developed by <strong>Unnecessary Work</strong>,
+        handles user data in compliance with the EU General Data Protection Regulation (GDPR) and Google Play
+        Console requirements.
+      </p>
+
+      <div class="callout">
+        <strong>Local-first principle:</strong> METABOLIC does not require an account or login and
+        <strong>never sends your personal, dietary, recipe, or body-weight data to any proprietary Unnecessary
+        Work servers</strong>. All personal data stays exclusively on your device.
+      </div>
+
+      <h3>1. Data Controller &amp; Contact</h3>
+      <p>
+        <strong>Unnecessary Work</strong><br />
+        Contact email: <a href="mailto:unnecessarywork79@gmail.com">unnecessarywork79@gmail.com</a>
+      </p>
+
+      <h3>2. Data stored strictly locally on your device</h3>
+      <p>
+        The app uses a local <strong>SQLite</strong> database (<code>nutrition_app.db</code>) and local system
+        preferences (<strong>SharedPreferences</strong>) to store the following data on your device:
+      </p>
+      <ul>
+        <li>
+          <strong>Profile and nutritional goals:</strong> optional nickname, height, birth year, gender,
+          weekly work/sport activity hours, goal type (cut/maintain/bulk), calorie and macronutrient targets,
+          and meal calorie distribution.
+        </li>
+        <li>
+          <strong>Food diary and recipes:</strong> daily logged meals, quantities, calories, macro and
+          micronutrients, searched or scanned foods cached locally, and your custom recipes and ingredients.
+        </li>
+        <li>
+          <strong>Weight &amp; hydration tracking:</strong> body-weight history, daily water intake logs,
+          and local hydration reminder schedules.
+        </li>
+        <li>
+          <strong>App preferences:</strong> theme mode (system/light/dark), unit system (metric/imperial),
+          chart visibility toggles, recently used foods, and cached Pro unlock status.
+        </li>
+        <li>
+          <strong>CSV exports &amp; imports:</strong> CSV files exported by you (detailed, summary, or sample)
+          or imported from your device via the system file picker are processed locally. When sharing a CSV, a
+          temporary file is written to your device cache solely to hand it over to the Android share sheet.
+        </li>
+        <li>
+          <strong>Recipe link sharing:</strong> when you share a recipe, the recipe payload is encoded
+          directly into the generated link on your device (<code>https://unnecessarywork79-prog.github.io/recipe?...</code> /
+          <code>metabolic://recipe?...</code>) without uploading anything to Unnecessary Work servers.
+        </li>
+      </ul>
+      <p>
+        <strong>Note on estimates:</strong> nutritional analytics (such as 7-day estimated blood marker
+        trends or estimated micronutrients) are computed strictly on-device for informational purposes only
+        and do not constitute medical advice.
+      </p>
+
+      <h3>3. Device permissions</h3>
+      <ul>
+        <li>
+          <strong>Camera (<code>CAMERA</code>):</strong> used exclusively when you open the barcode scanner
+          to scan packaged food barcodes. No photos or video recordings are stored or sent to Unnecessary Work.
+        </li>
+        <li>
+          <strong>Notifications &amp; scheduling (<code>POST_NOTIFICATIONS</code>,
+          <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong>
+          used solely to schedule local water-intake reminders on your device (no remote push notifications).
+        </li>
+        <li>
+          <strong>Internet (<code>INTERNET</code>):</strong> required to query public nutrition databases,
+          download on-device translation language models, process Google Play purchases, and load banner ads
+          in the free version.
+        </li>
+      </ul>
+
+      <h3>4. Third-Party SDKs and External Services</h3>
+      <p>The app integrates only the following third-party SDKs and public APIs:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob (Google Mobile Ads SDK):</strong> active only in the free version of the app
+          to display banner ads on Android (automatically disabled when Pro is unlocked). Google AdMob may
+          collect device information, the Android Advertising ID, IP address, ad interaction metrics, and
+          diagnostic data to serve, measure, and (where consented) personalize ads.
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Google Play Billing / Google Play Services (<code>in_app_purchase</code>):</strong>
+          processes the one-time lifetime Pro upgrade (<code>metabolic_pro_lifetime</code>) and purchase
+          restoration directly through Google Play Store. Payment details are handled exclusively by Google.
+        </li>
+        <li>
+          <strong>Open Food Facts (<code>world.openfoodfacts.org</code> / <code>it.openfoodfacts.org</code>):</strong>
+          when you search packaged foods or scan a barcode not cached locally, only the search query or
+          barcode is sent to Open Food Facts' public API to fetch nutrition facts.
+          <a href="https://world.openfoodfacts.org/terms-of-use" target="_blank" rel="noopener noreferrer">Open Food Facts Terms</a>.
+        </li>
+        <li>
+          <strong>USDA FoodData Central (<code>api.nal.usda.gov</code>):</strong>
+          when searching generic foods, your search keyword is sent to the public USDA API to retrieve
+          nutrient values.
+        </li>
+        <li>
+          <strong>Google ML Kit On-Device Translation:</strong>
+          downloads Italian/English language models from Google ML Kit when needed so USDA food names can be
+          translated strictly offline on your device.
+        </li>
+      </ul>
+
+      <h3>5. Legal Basis for Processing (GDPR)</h3>
+      <ul>
+        <li><strong>Performance of the service requested (Art. 6(1)(b) GDPR):</strong> local diary, recipe, calculation, nutrition lookup, and in-app purchase features.</li>
+        <li><strong>Consent (Art. 6(1)(a) GDPR):</strong> optional device permissions (camera, notifications) and personalized advertising consent where required in the EEA/UK.</li>
+        <li><strong>Legitimate interest (Art. 6(1)(f) GDPR):</strong> displaying limited/non-personalized ads in the free tier, fraud prevention, and technical stability.</li>
+      </ul>
+
+      <h3>6. Data Retention, Deletion &amp; Ad Consent Controls</h3>
+      <p>
+        Your data remains on your device for as long as you choose to keep it. You can edit or delete
+        individual entries inside the app anytime, or <strong>permanently delete all local data</strong> by:
+      </p>
+      <ul>
+        <li>Going to <strong>Android Settings &rarr; Apps &rarr; METABOLIC &rarr; Storage &rarr; Clear data</strong>.</li>
+        <li>Uninstalling the app from your device.</li>
+      </ul>
+      <p>
+        You can revoke camera or notification permissions anytime in Android system settings, and you can
+        revoke or restrict personalized ads via your device's Google settings
+        (<strong>Settings &rarr; Google &rarr; Ads</strong>, resetting or deleting your Advertising ID) or
+        by upgrading to METABOLIC Pro, which disables AdMob entirely.
+      </p>
+
+      <h3>7. Your Rights (GDPR) &amp; Children</h3>
+      <p>
+        Under Articles 15–22 of the GDPR, you have the right to access, rectify, erase, restrict, object to
+        processing, export your data (also available via in-app CSV export), and lodge a complaint with your
+        local data protection supervisory authority. Because Unnecessary Work stores no personal data on
+        external servers, your data remains directly under your control on your device.
+      </p>
+      <p>
+        This app is not directed at children under 14 (or the applicable minimum age in your jurisdiction) and
+        does not knowingly collect personal data from children.
+      </p>
+
+      <h3>8. Changes to this Privacy Policy</h3>
+      <p>
+        Any updates to this Privacy Policy will be posted on this page with an updated revision date. If you
+        have questions, contact us at:
+        <a href="mailto:unnecessarywork79@gmail.com">unnecessarywork79@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Unnecessary Work &mdash; METABOLIC: Kcal Master (<code>com.unnecessarywork.metabolic</code>)
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-btn');
+      var itCard = document.getElementById('privacy-it');
+      var enCard = document.getElementById('privacy-en');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang');
+          buttons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+
+          if (lang === 'it') {
+            itCard.classList.remove('hidden');
+            enCard.classList.add('hidden');
+          } else if (lang === 'en') {
+            itCard.classList.add('hidden');
+            enCard.classList.remove('hidden');
+          } else {
+            itCard.classList.remove('hidden');
+            enCard.classList.remove('hidden');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
